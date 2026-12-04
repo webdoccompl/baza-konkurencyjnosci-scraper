@@ -1,0 +1,9 @@
+{
+  "keywords": ["szkolenie", "kurs"],
+  "cpvPrefixes": ["80"],
+  "voivodeships": ["mazowieckie", "łódzkie"],
+  "publishedWithinDays": 7,
+  "onlyOpen": true,
+  "onlyNew": true,
+  "maxItems": 200
+}
